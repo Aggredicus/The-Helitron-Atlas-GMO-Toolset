@@ -2,6 +2,12 @@
 
 ### Exploring the next frontier of programmable genome architecture
 
+### [Explore the interactive Helitron Atlas →](https://aggredicus.github.io/The-Helitron-Atlas-GMO-Toolset/)
+
+Discover the molecular mechanism atlas, eight scientific hypotheses, interactive fidelity models, downloadable research resources, and linked primary literature.
+
+*GitHub Pages deployment pending.* In the meantime, [download the standalone Atlas HTML](https://raw.githubusercontent.com/Aggredicus/The-Helitron-Atlas-GMO-Toolset/main/index.html) (save the file and open it in your browser).
+
 **What if genome engineering could move and reorganize genetic information, rather than only edit it in place?**
 
 The Helitron Atlas is an independent, interdisciplinary research initiative exploring the biology of rolling-circle DNA transposons and their potential relevance to a future generation of genome engineering technologies.
@@ -38,7 +44,7 @@ The Atlas publication is being developed as an accessible resource for scientist
 - Interactive mathematical illustrations and analytical workbenches for evaluating hypothetical product distributions.
 - Downloadable research-planning and observation templates.
 
-The website prototype has been prepared separately; this repository initialization establishes the project's public research home. A hosted Atlas link will be added when deployment is verified.
+The standalone Atlas (v0.2) is included in [index.html](index.html). The intended GitHub Pages address is linked above; hosting must be enabled and verified before it can be described as live.
 
 ## Scientific foundations
 
